@@ -104,7 +104,7 @@ Used for managing or controlling player-related functionality.
 
 ## 🧑‍💻 Author
 
-Parth Lohar  
+Vignesh Dalvi
 
 ---
 
